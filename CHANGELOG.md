@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.3 (2026-12-02)
+
+### Security
+
+- cross-spawn: 7.0.6 to 7.1.2 (GHSA-ghv9-86vm-4v8m).
+
 ## 1.1.2 (2026-11-13)
 
 ### Security
