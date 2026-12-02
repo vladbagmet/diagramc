@@ -38,7 +38,7 @@ its own license file. Versions are those pinned in `package-lock.json`.
 | cookie | 0.7.2 | MIT | https://github.com/jshttp/cookie |
 | cookie-signature | 1.2.2 | MIT | https://github.com/visionmedia/node-cookie-signature |
 | cors | 2.8.6 | MIT | https://github.com/expressjs/cors |
-| cross-spawn | 7.0.6 | MIT | https://github.com/moxystudio/node-cross-spawn |
+| cross-spawn | 7.1.2 | MIT | https://github.com/moxystudio/node-cross-spawn |
 | debug | 4.4.3 | MIT | https://github.com/debug-js/debug |
 | depd | 2.0.0 | MIT | https://github.com/dougwilson/nodejs-depd |
 | dunder-proto | 1.0.1 | MIT | https://github.com/es-shims/dunder-proto |
@@ -1177,7 +1177,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### cross-spawn 7.0.6 (MIT)
+### cross-spawn 7.1.2 (MIT)
 
 ```text
 The MIT License (MIT)
