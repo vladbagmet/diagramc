@@ -67,7 +67,7 @@ its own license file. Versions are those pinned in `package-lock.json`.
 | harfbuzzjs | 1.6.3 | MIT | https://github.com/harfbuzz/harfbuzzjs |
 | has-symbols | 1.1.0 | MIT | https://github.com/inspect-js/has-symbols |
 | hasown | 2.0.4 | MIT | https://github.com/inspect-js/hasOwn |
-| hono | 4.13.18 | MIT | https://github.com/honojs/hono |
+| hono | 4.13.28 | MIT | https://github.com/honojs/hono |
 | http-errors | 2.0.1 | MIT | https://github.com/jshttp/http-errors |
 | iconv-lite | 0.7.3 | MIT | https://github.com/pillarjs/iconv-lite |
 | inherits | 2.0.4 | ISC | https://github.com/isaacs/inherits |
@@ -2197,7 +2197,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-### hono 4.13.18 (MIT)
+### hono 4.13.28 (MIT)
 
 ```text
 MIT License

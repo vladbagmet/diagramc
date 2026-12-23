@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.4 (2026-12-23)
+
+### Security
+
+- hono: 4.13.18 to 4.13.28 (GHSA-fchq-xxfc-3c5m). Transitive
+  dependency of @modelcontextprotocol/sdk.
+
 ## 1.1.3 (2026-12-02)
 
 ### Security
